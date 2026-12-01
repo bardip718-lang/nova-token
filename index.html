@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a12">
+  <meta name="description" content="NOVA — a community-powered Solana meme coin inspired by AI and space. No promises, just community.">
+  <title>NOVA — Explore the Universe</title>
+  <link rel="icon" href="./assets/nova-mark.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:dark;--bg:#080a12;--panel:#101522;--line:rgba(190,202,255,.13);--text:#f4f6ff;--muted:#a4acc2;--blue:#8bb8ff;--violet:#a78bfa;--mint:#91f5dc}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#24345c 0,transparent 43%),radial-gradient(ellipse at 85% 55%,rgba(80,56,139,.16),transparent 35%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:.16em}.brand img{width:34px;height:34px}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover,.textlink:hover{color:white}
+    .hero{min-height:650px;display:grid;place-items:center;text-align:center;padding:90px 0 85px;position:relative;overflow:hidden}.orb{position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#f3f7ff 0,#a9c8ff 3%,#6b7dce 12%,#323b79 31%,#171c3a 54%,transparent 70%);filter:drop-shadow(0 0 80px rgba(116,142,255,.3));opacity:.62;top:48px;left:50%;transform:translateX(-50%);pointer-events:none}.hero-inner{position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;color:#cbd7ff;background:rgba(12,18,34,.65);font-size:12px;letter-spacing:.14em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--mint);border-radius:50%;box-shadow:0 0 12px var(--mint)}h1{font-size:clamp(64px,12vw,128px);line-height:.95;letter-spacing:-.075em;margin:30px 0 18px;font-weight:850;background:linear-gradient(110deg,#fff 20%,#c8d8ff 52%,#9d8cff 90%);color:transparent;background-clip:text}.hero p{max-width:590px;margin:0 auto;color:#b7c0d6;font-size:clamp(16px,2vw,19px)}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:0 21px;border-radius:13px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}.btn.primary{color:#080b14;background:linear-gradient(110deg,#dce8ff,#a9c5ff 55%,#c2a9ff);border:0;box-shadow:0 8px 35px rgba(132,156,255,.2)}.btn:hover{transform:translateY(-2px)}.btn.secondary{background:rgba(255,255,255,.04);color:#e5eaff}.note{font-size:12px!important;color:#8994ad!important;margin-top:18px!important}
+    section{padding:74px 0}.section-head{text-align:center;margin:0 auto 34px;max-width:650px}.kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:800}.section-head h2{font-size:clamp(30px,5vw,46px);letter-spacing:-.045em;margin:8px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(22,29,48,.92),rgba(12,16,28,.92));min-height:175px}.card .icon{font-size:24px}.card h3{margin:14px 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .tokenbox{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{padding:22px;border:1px solid var(--line);border-radius:16px;background:rgba(16,21,34,.8)}.stat span{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.12em}.stat strong{display:block;font-size:22px;margin-top:6px;overflow-wrap:anywhere}.address{font-size:14px!important;line-height:1.5}.copy{border:0;background:transparent;color:var(--blue);font-weight:700;cursor:pointer;padding:8px 0 0}
+    .disclaimer{border:1px solid rgba(255,204,128,.2);background:rgba(255,190,100,.055);padding:20px;border-radius:16px;color:#c7c0b5;font-size:13px}.disclaimer strong{color:#f0d6ad}.footer{border-top:1px solid var(--line);padding:28px 0;color:#8993aa;font-size:12px}.footerinner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:760px){.navlinks{gap:13px;font-size:12px}.grid{grid-template-columns:1fr}.hero{min-height:590px}.orb{width:290px;height:290px;top:70px}.tokenbox{grid-template-columns:1fr}.wrap{width:min(100% - 30px,1120px)}section{padding:58px 0}}
+    @media(max-width:430px){.navlinks a:nth-child(2){display:none}.nav{height:66px}.hero{padding:75px 0}.btn{width:100%}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#"><img src="./assets/nova-mark.svg" alt="">NOVA</a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#token">Token</a><a href="#community">Community</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="orb" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="eyebrow"><span class="dot"></span> Solana community token</div>
+        <h1>NOVA</h1>
+        <p>A community-powered meme coin inspired by AI, space and the limitless possibilities of the digital universe.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://pump.fun/create" target="_blank" rel="noopener noreferrer">Open Pump.fun ↗</a>
+          <a class="btn secondary" href="#token">Explore token details</a>
+        </div>
+        <p class="note">Not an investment offer. No guaranteed returns or price appreciation.</p>
+      </div>
+    </section>
+    <section id="about" class="wrap">
+      <div class="section-head"><div class="kicker">The idea</div><h2>A little spark. A big universe.</h2><p>NOVA is a meme-first community project. Its identity is built around curiosity, creativity and the shared fun of exploring the crypto universe.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">✦</div><h3>AI-inspired</h3><p>A visual identity shaped by the imagination of artificial intelligence and what comes next.</p></article>
+        <article class="card"><div class="icon">◎</div><h3>Built on Solana</h3><p>Designed for the Solana ecosystem, with launch details and the verified token address to be published after launch.</p></article>
+        <article class="card"><div class="icon">↗</div><h3>Community-led</h3><p>Transparent updates and clearly described community distributions. No hidden promises.</p></article>
+      </div>
+    </section>
+    <section id="token" class="wrap">
+      <div class="section-head"><div class="kicker">Token information</div><h2>Clear details. No hype math.</h2><p>These are planned project details, not proof that a token has already been created.</p></div>
+      <div class="tokenbox">
+        <div class="stat"><span>Token name</span><strong>NOVA</strong></div>
+        <div class="stat"><span>Ticker</span><strong>$NOVA</strong></div>
+        <div class="stat"><span>Network / pair</span><strong>Solana / SOL</strong></div>
+        <div class="stat"><span>Launch status</span><strong>Not launched yet</strong></div>
+        <div class="stat"><span>Creator wallet (public address supplied)</span><strong class="address">3TLHsEzfd8S4VRrTqwV6zGJZ7QtKyFoMJUYUQ1smfsnF</strong><button class="copy" id="copyWallet" type="button">Copy public address</button></div>
+        <div class="stat"><span>Community distribution plan</span><strong>5% of tokens acquired for giveaways</strong></div>
+      </div>
+    </section>
+    <section id="community" class="wrap">
+      <div class="section-head"><div class="kicker">Join the journey</div><h2>Explore the NOVA universe.</h2><p>Follow official community channels when they are published. Always verify links before connecting a wallet.</p>
+        <div class="actions"><a class="btn primary" href="https://pump.fun" target="_blank" rel="noopener noreferrer">Visit Pump.fun ↗</a></div>
+      </div>
+      <div class="disclaimer"><strong>Risk notice</strong><br>NOVA is a speculative meme-coin concept. Crypto assets can be extremely volatile and you may lose all funds used to acquire them. This page does not promise profits, returns, listings, liquidity or future utility. Token launch status, contract address, supply and distribution details must be independently verified on-chain after creation. Never share a wallet recovery phrase or private key.</div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footerinner"><span>© <span id="year"></span> NOVA Community</span><span>Independent community project · Solana</span></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('copyWallet').addEventListener('click', async () => {
+      const address = '3TLHsEzfd8S4VRrTqwV6zGJZ7QtKyFoMJUYUQ1smfsnF';
+      const button = document.getElementById('copyWallet');
+      try { await navigator.clipboard.writeText(address); button.textContent = 'Copied ✓'; }
+      catch { button.textContent = address; }
+    });
+  </script>
+</body>
+</html>
